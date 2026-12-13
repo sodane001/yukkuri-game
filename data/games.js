@@ -485,6 +485,306 @@ window.GAMES = [
       ["a", "その前に、まず1匹育てなさいよ。"]
     ],
     added: "2026-12-13"
+  },
+  {
+    id: "cookie-clicker",
+    steam: 1454400,
+    title: "Cookie Clicker",
+    catch: "クッキーを1枚焼くところから、宇宙をクッキーで埋めつくすまで。",
+    image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1454400/header.jpg",
+    developer: "Orteil / DashNet",
+    released: "2021-09-01",
+    genres: ["インクリメンタル", "放置", "カジュアル", "インディー", "ドット絵", "管理", "経済", "収集ゲーム", "笑える", "2D", "資源管理", "ミーム", "ストラテジー", "シミュレーション", "コメディ", "シングルプレイヤー", "建設", "カラフル", "タッチフレンドリー", "変態"],   // Steam のタグ
+    minutes: 180,
+    timeNote: "見立て(終わりのない放置ゲーム。区切りを決めて撮る)",
+    videoLength: "10〜15分",
+    recommend: 3,
+    highlight: "おばあちゃんを増やしすぎて、画面の様子がだんだんおかしくなっていく場面",
+    price: 580,
+    platforms: ["PC"],
+    demo: false,                 // 体験版: Steam の番号。なければ false
+    japanese: "音声",           // 日本語: "字幕" / "音声" / false
+    earlyAccess: false,
+    coop: "",                  // 協力プレイ。なければ ""
+    controller: false,
+    tags: ["ツッコミどころ多め", "操作かんたん", "セリフ少なめ"],
+    yukkuri: 4,
+    scores: { tsukkomi: 4, scare: 2, story: 1, ease: 5 },
+    points: [
+      "放置ゲームの定番で、名前を知っている人が多い",
+      "数字の桁がどんどん増えていくので、早送りでも伸びがわかる",
+      "おばあちゃん・工場・時間マシンなど、建物の説明文がツッコミのネタになる",
+      "クリックだけで遊べる"
+    ],
+    cautions: [
+      "エンディングがないので、「1兆枚まで」など区切りを決めて撮る",
+      "放置の時間が長いので、編集で大きく切る前提で"
+    ],
+    guideline: "要確認",
+    guidelineUrl: "",
+    links: [],
+    talk: [
+      ["a", "クッキーを押すだけで何が面白いのよ。"],
+      ["b", "気づいたら朝になってるんだぜ……。"]
+    ],
+    added: "2026-12-13"
+  },
+  {
+    id: "one-million-coins",
+    steam: 5258340,
+    title: "One Million Coins",
+    catch: "100万枚のコインが眠る金庫を、ツルハシ1本で掘りつくせ。",
+    image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258340/11ce91f7fb2c45add1b4607a0ba1c26b1c0fcd31/header.jpg",
+    developer: "OYU Games",
+    released: "2026-10-13",
+    genres: ["カジュアル", "インクリメンタル", "探検", "3D", "ローグライクアクション", "自動化", "ファーストパーソン", "カートゥーン風", "シングルプレイヤー", "インディー", "資源管理", "スタイライズド", "建設", "心地よい", "カピバラ", "マルチプレイヤー", "人工知能", "シミュレーション", "協力プレイ"],   // Steam のタグ
+    minutes: 90,
+    timeNote: "見立て(ストアに「短い」と書いてある。100万枚を集めきれば終わり)",
+    videoLength: "15〜20分",
+    recommend: 5,
+    highlight: "道具がそろって、コインの山が一気に崩れていく場面",
+    price: 350,
+    platforms: ["PC"],
+    demo: false,                 // 体験版: Steam の番号。なければ false
+    japanese: "字幕",           // 日本語: "字幕" / "音声" / false
+    earlyAccess: false,
+    coop: "",                  // 協力プレイ。なければ ""
+    controller: true,
+    tags: ["操作かんたん", "セリフ少なめ", "1本で完結", "クリアまで短い"],
+    yukkuri: 4,
+    scores: { tsukkomi: 3, scare: 1, story: 1, ease: 5 },
+    points: [
+      "終わりのある短いインクリメンタルで、1本の動画にまとめやすい",
+      "残りのコインの数が目に見えて減っていくので、進み具合がわかりやすい",
+      "道具を買うたびに掘る速さが上がり、気持ちいい場面が多い",
+      "350円と安い"
+    ],
+    cautions: [
+      "お話はほとんどないので、掛け合いで盛り上げる"
+    ],
+    guideline: "要確認",
+    guidelineUrl: "",
+    links: [],
+    talk: [
+      ["b", "100万枚ぜんぶオレのものだぜ！"],
+      ["a", "掘るのはいいけど、ちゃんと預けなさいよ。"]
+    ],
+    added: "2026-12-13"
+  },
+  {
+    id: "shisho-no-oshigoto",
+    steam: 4197610,
+    title: "司書のお仕事：魔導図書館を片付けろ！",
+    catch: "魔導図書館に散らばった3,072冊を、ぜんぶ元の棚へ戻せ。",
+    image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4197610/2162be8e12b6bcbf696e508a4b6297c378c33bda/header.jpg",
+    developer: "ArtRising",
+    released: "2026-04-30",
+    genres: ["リラックス", "整理整頓", "収集ゲーム", "人工知能", "シングルプレイヤー", "パズル", "カジュアル", "探し物", "シミュレーション", "魔法", "3D", "ファンタジー", "笑える", "雰囲気", "没入シミュレーション", "インディー", "リアル", "戦術", "スコアアタック", "ミーム"],   // Steam のタグ
+    minutes: 180,
+    timeNote: "見立て(3,072冊を片付けきれば終わり)",
+    videoLength: "15〜20分",
+    recommend: 4,
+    highlight: "アビリティがそろって、本がまとめて棚へ戻っていく場面",
+    price: 700,
+    platforms: ["PC"],
+    demo: false,                 // 体験版: Steam の番号。なければ false
+    japanese: "字幕",           // 日本語: "字幕" / "音声" / false
+    earlyAccess: false,
+    coop: "",                  // 協力プレイ。なければ ""
+    controller: true,
+    tags: ["操作かんたん", "セリフ少なめ", "1本で完結"],
+    yukkuri: 4,
+    scores: { tsukkomi: 3, scare: 1, story: 1, ease: 4 },
+    points: [
+      "「3,072冊」というゴールがはっきりしていて、1本の動画の目標にしやすい",
+      "散らかった図書館がきれいになっていくので、ビフォーアフターが絵になる",
+      "アビリティで作業が速くなり、後半ほど気持ちよくなる",
+      "日本語に対応している"
+    ],
+    cautions: [
+      "同じ作業がつづくので、早送りと区切りを多めに"
+    ],
+    guideline: "要確認",
+    guidelineUrl: "",
+    links: [],
+    talk: [
+      ["a", "3,072冊……誰がこんなに散らかしたのよ。"],
+      ["b", "魔法でパパッと片付けるぜ！"]
+    ],
+    added: "2026-12-13"
+  },
+  {
+    id: "bakery-simulator-online",
+    steam: 4826100,
+    title: "Bakery Simulator Online",
+    catch: "生地をこねて、焼いて、並べて。自分だけのパン屋を切り盛りしよう。",
+    image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4826100/e64916d3df5f691f347ef4d60f930e96c9b08114/header.jpg",
+    developer: "Ripen Games",
+    released: "2026-12-15",
+    genres: ["シミュレーション", "料理", "ショップキーパー", "オンライン協力プレイ", "時間管理", "マルチプレイヤー", "資源管理", "クラフト", "経済", "管理", "カジュアル", "シングルプレイヤー", "3D", "ファーストパーソン", "リアル", "カラフル"],   // Steam のタグ
+    minutes: 120,
+    timeNote: "見立て(終わりのない経営ゲーム。区切りを決めて撮る)",
+    videoLength: "15〜20分",
+    recommend: 3,
+    highlight: "お客さんが押し寄せて、焼くのも並べるのも間に合わなくなる場面",
+    price: null,
+    platforms: ["PC"],
+    demo: 5362540,               // 体験版: Steam の番号。なければ false
+    japanese: "字幕",           // 日本語: "字幕" / "音声" / false
+    earlyAccess: false,
+    coop: "最大4人(オンライン)",                  // 協力プレイ。なければ ""
+    controller: false,
+    tags: ["操作かんたん", "セリフ少なめ"],
+    yukkuri: 3,
+    scores: { tsukkomi: 3, scare: 1, story: 1, ease: 4 },
+    points: [
+      "パンを焼く・並べる・売るの流れがわかりやすい",
+      "最大4人のオンライン協力プレイができるので、コラボ回にも向く",
+      "体験版があるので、買う前にためせる",
+      "日本語に対応している"
+    ],
+    cautions: [
+      "2026年12月15日発売予定。値段もまだ出ていない",
+      "終わりのない経営ゲームなので、「お店を広げるまで」など区切りを決めて撮る"
+    ],
+    guideline: "要確認",
+    guidelineUrl: "",
+    links: [],
+    talk: [
+      ["b", "焼きたてのパン、ぜんぶ味見してやるぜ！"],
+      ["a", "売り物を食べるんじゃないわよ。"]
+    ],
+    added: "2026-12-13"
+  },
+  {
+    id: "aquarium-wa-odoranai-se",
+    steam: 3675470,
+    title: "アクアリウムは踊らない Special Edition",
+    catch: "恐怖の世界になった水族館で、いなくなった親友を探すホラーアドベンチャー。",
+    image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3675470/47f7b744a2b42eafe748dc2fadf3e44faa055286/header_japanese.jpg",
+    developer: "橙々 / Gotcha Gotcha Games",
+    released: "2025-07-31",
+    genres: ["女性主人公", "ホラー", "精神的恐怖", "マルチエンディング", "インディー", "RPG", "かわいい", "アドベンチャー", "物語性", "シングルプレイヤー", "デザイン＆イラストレーション", "ドット絵", "2D", "雰囲気", "ダーク", "ビジュアルノベル", "探検", "アニメ", "2Dプラットフォーム", "カートゥーン風"],   // Steam のタグ
+    minutes: 360,
+    timeNote: "見立て",
+    videoLength: "20〜30分",
+    recommend: 3,
+    highlight: "水族館に隠された謎の正体がわかる場面",
+    price: 2200,
+    platforms: ["PC"],
+    demo: 3813230,               // 体験版: Steam の番号。なければ false
+    japanese: "音声",           // 日本語: "字幕" / "音声" / false
+    earlyAccess: false,
+    coop: "",                  // 協力プレイ。なければ ""
+    controller: true,
+    tags: ["選択肢・分岐あり", "マルチエンド", "考察しがい", "じわじわ怖い", "グロ控えめ"],
+    yukkuri: 4,
+    scores: { tsukkomi: 2, scare: 3, story: 5, ease: 3 },
+    points: [
+      "ストアに「ホラー要素は弱め」とあり、怖いのが苦手な視聴者にも見せやすい",
+      "マルチエンドで、選択によって結末が変わる",
+      "個性的な少女たちが登場し、お話の考察で盛り上がれる",
+      "体験版がある"
+    ],
+    cautions: [
+      "お話が長めなので、1本にするなら前半だけ・総集編などの形に",
+      "ストアに「大人向けコンテンツ全般」の注意書きがある",
+      "謎解きのネタバレに気をつける"
+    ],
+    guideline: "要確認",
+    guidelineUrl: "",
+    links: [],
+    talk: [
+      ["a", "夜の水族館って、それだけでちょっと怖いわね……。"],
+      ["b", "あの魚、こっち見てないか……？"]
+    ],
+    added: "2026-12-13"
+  },
+  {
+    id: "getting-over-it",
+    steam: 240720,
+    title: "Getting Over It with Bennett Foddy",
+    catch: "壺に入った男が、ハンマー1本で山を登る。落ちたら、ぜんぶやり直し。",
+    image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/240720/header.jpg",
+    developer: "Bennett Foddy",
+    released: "2017-12-06",
+    genres: ["精神的恐怖", "高難易度", "シングルプレイヤー", "物理", "哲学的", "ホラー", "笑える", "プラットフォーム", "インディー", "毒のあるユーモア", "カジュアル", "サバイバルホラー", "リプレイ性", "アドベンチャー", "コメディ", "アクション", "物語性", "良質サントラ", "ストラテジー", "サードパーソン"],   // Steam のタグ
+    minutes: 300,
+    timeNote: "見立て(うまさで大きく変わる。数時間〜何十時間)",
+    videoLength: "15〜25分",
+    recommend: 4,
+    highlight: "あと少しのところから、いちばん下まで落ちる場面",
+    price: 820,
+    platforms: ["PC"],
+    demo: false,                 // 体験版: Steam の番号。なければ false
+    japanese: "字幕",           // 日本語: "字幕" / "音声" / false
+    earlyAccess: false,
+    coop: "",                  // 協力プレイ。なければ ""
+    controller: true,
+    tags: ["ツッコミどころ多め", "セリフ少なめ", "グロ控えめ"],
+    yukkuri: 5,
+    scores: { tsukkomi: 5, scare: 1, story: 2, ease: 1 },
+    points: [
+      "落ちたときのくやしさが、そのまま撮れ高になる",
+      "作者のナレーションが入り、落ちるたびにツッコミどころが生まれる",
+      "実況の定番で、知っている人が多い",
+      "操作はマウスだけ(でもむずかしい)"
+    ],
+    cautions: [
+      "クリアまでの時間が読めない。「どこまで登れるか」で1本にする手もある",
+      "イライラする場面が長くなりがちなので、編集で切る"
+    ],
+    guideline: "要確認",
+    guidelineUrl: "",
+    links: [],
+    talk: [
+      ["b", "あと少しで……あっ。"],
+      ["a", "……いちばん下まで戻ったわね。"]
+    ],
+    added: "2026-12-13"
+  },
+  {
+    id: "buckshot-roulette",
+    steam: 2835570,
+    title: "Buckshot Roulette",
+    catch: "ディーラーと、散弾銃で命がけのロシアンルーレット。",
+    image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2835570/header.jpg",
+    developer: "Mike Klubnika",
+    released: "2024-04-04",
+    genres: ["マルチプレイヤー", "ダーク", "ギャンブル", "ホラー", "ファーストパーソン", "ストラテジー", "シングルプレイヤー", "インディー", "心理的", "3D", "血", "精神的恐怖", "パズル", "アクション", "実験的", "ローグライク", "シミュレーション", "超現実的", "FPS", "ローグライト"],   // Steam のタグ
+    minutes: 60,
+    timeNote: "見立て(本編は1時間ほど)",
+    videoLength: "15〜20分",
+    recommend: 5,
+    highlight: "残り1発、実弾か空砲かを読んで引き金を引く場面",
+    price: 350,
+    platforms: ["PC"],
+    demo: false,                 // 体験版: Steam の番号。なければ false
+    japanese: "字幕",           // 日本語: "字幕" / "音声" / false
+    earlyAccess: false,
+    coop: "",                  // 協力プレイ。なければ ""
+    controller: true,
+    tags: ["びっくり系", "考察しがい", "セリフ少なめ", "1本で完結", "クリアまで短い"],
+    yukkuri: 5,
+    scores: { tsukkomi: 4, scare: 4, story: 2, ease: 4 },
+    points: [
+      "1回の勝負がすぐ終わり、緊張と結果が短い間にくり返される",
+      "アイテムで弾を読む駆け引きがあり、掛け合いで作戦会議ができる",
+      "本編が1時間ほどで、1本の動画にまとめやすい",
+      "最大4人の対戦モードもある(協力ではなく対戦)"
+    ],
+    cautions: [
+      "銃で撃たれる場面と血の表現がある",
+      "大きな音でびっくりする場面がある"
+    ],
+    guideline: "要確認",
+    guidelineUrl: "",
+    links: [],
+    talk: [
+      ["a", "これ、実弾なの？ 空砲なの？"],
+      ["b", "……自分に撃つぜ。"]
+    ],
+    added: "2026-12-13"
   }
 
 ];
