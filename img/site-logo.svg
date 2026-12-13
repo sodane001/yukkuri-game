@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="ゆっくりゲーム">
+  <!-- カチンコの本体 -->
+  <rect x="10" y="38" width="100" height="72" rx="16" fill="#191c23" stroke="#ffcf33" stroke-width="6"/>
+  <!-- カチンコの上の板(少し開いている) -->
+  <g transform="rotate(-14 14 34)">
+    <rect x="12" y="16" width="98" height="22" rx="7" fill="#ffcf33"/>
+    <path d="M30 16 l-12 22 h12 l12 -22 z M58 16 l-12 22 h12 l12 -22 z M86 16 l-12 22 h12 l12 -22 z" fill="#191c23"/>
+  </g>
+  <!-- 再生ボタン -->
+  <path d="M50 58 L78 74 L50 90 Z" fill="#f2f3f5" stroke="#f2f3f5" stroke-width="5" stroke-linejoin="round"/>
+  <!-- 録画中の赤い点 -->
+  <circle cx="92" cy="54" r="7" fill="#ff3d5a"/>
+</svg>
