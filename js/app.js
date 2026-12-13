@@ -58,7 +58,7 @@
   const isUpcoming = (g) => !!g.released && g.released > new Date().toISOString().slice(0, 10);
   /* ネタバレを伏せる。押すと見える(もう一度押すと隠れる) */
   const spoiler = (text) =>
-    `<span class="spoiler" role="button" tabindex="0" aria-expanded="false" data-spoiler><span class="spoiler-cover">⚠ ネタバレ注意 ― 押すと見えます</span><span class="spoiler-text">${esc(text)}</span></span>`;
+    `<span class="spoiler" role="button" tabindex="0" aria-expanded="false" data-spoiler><span class="spoiler-cover">⚠ ネタバレ・押すと見える</span><span class="spoiler-text">${esc(text)}</span></span>`;
   const byNew = (a, b) => String(b.added || "").localeCompare(String(a.added || ""));
 
   /* ---------- お気に入り ---------- */
@@ -67,8 +67,7 @@
   function toggleFav(id) { const f = getFavs(); const i = f.indexOf(id); i >= 0 ? f.splice(i, 1) : f.push(id); setFavs(f); return i < 0; }
   function updateFavCount() {
     const n = getFavs().filter(gameById).length;
-    const el = document.querySelector(".fav-count");
-    el.textContent = n; el.hidden = n === 0;
+    document.querySelectorAll(".fav-count").forEach((el) => { el.textContent = n; el.hidden = n === 0; });
   }
 
   /* ---------- カード ---------- */
@@ -152,7 +151,7 @@
       <section class="hero">
         <div>
           <span class="rec-badge"><i></i>REC</span>
-          <h1>撮れ高のあるゲームだけ、<br><em>1本で。</em></h1>
+          <h1><span class="nw">撮れ高のある</span><span class="nw">ゲームだけ、</span><br><em>1本で。</em></h1>
           <p>ゆっくり実況の「単発動画」にぴったりなゲームを紹介するサイトです。1本で完結して、見せ場があって、編集しやすい。そんなゲームを遊ぶ時間・Steam のタグ・体験版の有無からさがせます。</p>
           <form class="search-box" data-search-form>
             <input type="search" name="q" placeholder="ゲーム名・タグでさがす" aria-label="ゲームをさがす">
@@ -262,6 +261,10 @@
       <h1 class="page-title">ゲームをさがす</h1>
       <p class="page-lead">条件を選ぶと、すぐに結果が変わります。</p>
       <div class="search-layout">
+        <button type="button" class="filter-toggle" data-filter-toggle aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>
+          絞り込み<b data-filter-n hidden></b>
+        </button>
         <form class="filters" data-filters>
           <div class="filter-group">
             <label class="filter-label" for="f-q">キーワード</label>
@@ -286,7 +289,10 @@
             ${checks("extra", [{ id: "demo", label: "🎮 体験版あり・無料" }, { id: "ja", label: "日本語で遊べる" }, { id: "coop", label: "協力プレイできる" }, { id: "release", label: "完成版だけ(早期アクセス・発売前を除く)" }], multi(p.extra))}</fieldset>
           <fieldset class="filter-group"><legend>実況・配信</legend>
             ${checks("guide", [{ id: "1", label: "ガイドラインがあるものだけ" }], p.guide === "1" ? ["1"] : [])}</fieldset>
-          <button type="button" class="reset-btn" data-reset>条件をぜんぶ外す</button>
+          <div class="filter-foot">
+            <button type="button" class="reset-btn" data-reset>条件をぜんぶ外す</button>
+            <button type="button" class="btn btn-gold filter-done" data-filter-done>結果を見る</button>
+          </div>
         </form>
         <div>
           <div class="result-bar">
@@ -315,8 +321,19 @@
     const sortSel = app.querySelector("[data-sort]");
     const out = app.querySelector("[data-results]");
     const count = app.querySelector("[data-count]");
+    const toggle = app.querySelector("[data-filter-toggle]");
+    const nBadge = app.querySelector("[data-filter-n]");
+    const setOpen = (open) => {
+      form.classList.toggle("open", open);
+      toggle.setAttribute("aria-expanded", open);
+      if (!open) toggle.scrollIntoView({ block: "nearest" });
+    };
+    toggle.addEventListener("click", () => setOpen(!form.classList.contains("open")));
+    app.querySelector("[data-filter-done]").addEventListener("click", () => setOpen(false));
     const run = (pp) => {
       const list = filterGames(pp);
+      const n = Object.keys(pp).filter((k) => k !== "sort").reduce((sum, k) => sum + (["time", "genre", "tag", "platform", "extra"].includes(k) ? multi(pp[k]).length : 1), 0);
+      nBadge.textContent = n; nBadge.hidden = n === 0;
       count.textContent = `${list.length}本 見つかりました`;
       out.innerHTML = gridHtml(list, "条件を少しゆるめてみてください。");
     };
@@ -561,7 +578,7 @@
     if (parts[0] === "random") bindRandom();
 
     const current = navMap[parts[0]] || "";
-    document.querySelectorAll(".site-nav a").forEach((a) => a.classList.toggle("active", a.dataset.nav === current && parts[0] !== "game"));
+    document.querySelectorAll("[data-nav]").forEach((a) => a.classList.toggle("active", a.dataset.nav === current && parts[0] !== "game"));
     document.querySelector(".site-nav").classList.remove("open");
     document.querySelector(".menu-toggle").setAttribute("aria-expanded", "false");
     window.scrollTo(0, 0);

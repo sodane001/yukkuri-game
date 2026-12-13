@@ -428,3 +428,163 @@ a.chip:hover { border-color: var(--yellow); }
 .spoiler:hover .spoiler-cover { border-style: solid; }
 .spoiler.open .spoiler-cover { opacity: 0; pointer-events: none; }
 .spoiler.open .spoiler-text { filter: none; opacity: 1; user-select: text; }
+
+/* =========================================================
+   スマホ向け
+   ========================================================= */
+.nw { display: inline-block; }
+.tabbar, .filter-toggle { display: none; }
+.filter-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.filter-done { display: none; }
+
+@media (max-width: 720px) {
+  body { padding-bottom: calc(68px + env(safe-area-inset-bottom)); font-size: 15px; }
+  .wrap { width: calc(100% - 24px); }
+  main { padding: 18px 0 32px; }
+
+  /* ヘッダー */
+  .header-inner { min-height: 56px; gap: 8px; }
+  .brand-logo { width: 34px; height: 34px; }
+  .brand-name { font-size: 1.2rem; }
+  .brand-sub { font-size: .62rem; }
+  .site-nav a[data-nav="home"], .site-nav a[data-nav="ranking"], .site-nav a[data-nav="search"],
+  .site-nav a[data-nav="random"], .site-nav a[data-nav="favorites"] { display: none; }
+
+  /* 下のタブメニュー */
+  .tabbar {
+    display: grid; grid-template-columns: repeat(5, 1fr);
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
+    padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
+    background: rgba(16, 18, 22, .94); backdrop-filter: blur(14px);
+    border-top: 1px solid var(--line);
+  }
+  .tabbar a {
+    position: relative; display: flex; flex-direction: column; align-items: center; gap: 2px;
+    padding: 4px 0; text-decoration: none; color: var(--muted); font-size: .64rem; font-weight: 700;
+    border-radius: 12px; -webkit-tap-highlight-color: transparent;
+  }
+  .tabbar svg { width: 24px; height: 24px; }
+  .tabbar a.active { color: var(--yellow); }
+  .tabbar a.active svg { filter: drop-shadow(0 0 6px rgba(255, 207, 51, .45)); }
+  .tabbar a:active { background: var(--surface-2); }
+  .tabbar .fav-count { position: absolute; top: 0; left: calc(50% + 6px); margin: 0; }
+
+  /* 見出し */
+  .page-title { font-size: 1.45rem; }
+  .page-lead { font-size: .88rem; margin-bottom: 16px; }
+  .section { margin-top: 32px; }
+  .section-head { margin-bottom: 12px; }
+  .section-head h2 { font-size: 1.1rem; }
+
+  /* ホームの大きな枠 */
+  .hero { padding: 24px 18px 22px; border-radius: 20px; }
+  .hero-art { display: none; }
+  .hero h1 { font-size: 1.65rem; }
+  .hero p { font-size: .88rem; margin-bottom: 16px; }
+  .search-box button { padding: 10px 16px; }
+
+  /* 横にすべらせる行 */
+  .quick-times, .rank-filter, .stats {
+    flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none;
+    margin-inline: -18px; padding-inline: 18px;
+  }
+  .rank-filter { margin-inline: -12px; padding-inline: 12px; padding-bottom: 2px; }
+  .quick-times::-webkit-scrollbar, .rank-filter::-webkit-scrollbar, .stats::-webkit-scrollbar { display: none; }
+  .quick-times a, .rank-filter .chip { flex: none; }
+  .rank-filter .chip { padding: 5px 12px; font-size: .8rem; }
+  .tag-pill { font-size: .8rem; padding: 5px 6px 5px 10px; }
+
+  /* カード: 横長の1行に */
+  .card-grid { grid-template-columns: 1fr; gap: 10px; }
+  .game-card { border-radius: 14px; }
+  .game-card:hover { transform: none; box-shadow: none; }
+  .game-card > a { flex-direction: row; }
+  .game-card .cover { flex: none; width: 42%; aspect-ratio: auto; min-height: 96px; }
+  .game-card .cover img { position: absolute; inset: 0; }
+  .game-card .card-body { padding: 10px 12px; gap: 5px; }
+  .game-card .card-title { font-size: .92rem; padding-right: 26px; }
+  .game-card .card-catch { display: none; }
+  .game-card .card-meta .chip:nth-child(n+3):not(.chip-gold):not(.chip-green):not(.chip-red) { display: none; }
+  .game-card .chip { font-size: .7rem; padding: 1px 7px; }
+  .game-card .card-score { font-size: .7rem; }
+  .game-card .stars { font-size: .82rem; }
+  .fav-btn { width: 32px; height: 32px; font-size: .95rem; top: 6px; right: 6px; }
+  .cover-time { font-size: .68rem; left: 6px; bottom: 6px; }
+
+  /* ランキング: 小さな画像+文字 */
+  .rank-list { gap: 10px; }
+  .rank-body {
+    grid-template-columns: 112px 1fr; gap: 10px 12px; align-items: start;
+    padding: 10px; border-radius: 14px;
+  }
+  .rank-body:hover { transform: none; box-shadow: none; }
+  .rank-body .cover { aspect-ratio: 460 / 215; }
+  .rank-body .cover-time { display: none; }
+  .rank-text { gap: 4px; }
+  .rank-text .card-title { font-size: .95rem; }
+  .rank-text .card-catch { display: none; }
+  .rank-text .card-meta .chip { font-size: .7rem; padding: 1px 7px; }
+  .rank-highlight { grid-column: 1 / -1; font-size: .78rem; }
+  .rank-body > .rank-score { grid-column: 1; grid-row: 2; text-align: left; font-size: .66rem; }
+  .rank-no { width: 30px; height: 30px; font-size: .9rem; left: -6px; top: -6px; border-radius: 8px; }
+  .spoiler-cover { font-size: .72rem; padding: 0 8px; }
+
+  /* さがす: 絞り込みは押すと開く */
+  .search-layout { gap: 12px; }
+  .filter-toggle {
+    display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%;
+    padding: 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface);
+    font-weight: 800; cursor: pointer;
+  }
+  .filter-toggle svg { width: 20px; height: 20px; }
+  .filter-toggle b {
+    min-width: 1.6em; padding: 0 6px; border-radius: 999px; background: var(--yellow); color: #16181d; font-size: .78rem;
+  }
+  .filter-toggle[aria-expanded="true"] { border-color: var(--yellow); }
+  .filters { display: none; padding: 16px; }
+  .filters.open { display: block; }
+  .filter-done { display: inline-flex; }
+  .check-list label { padding: 5px 11px; font-size: .82rem; }
+  .result-bar { margin-bottom: 10px; }
+  .result-bar strong { font-size: .98rem; }
+
+  /* 遊ぶ時間 */
+  .time-band-head { padding: 10px 12px; }
+
+  /* ゲームの詳しいページ */
+  .breadcrumb { font-size: .76rem; margin-bottom: 10px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .detail-hero { padding: 0; gap: 0; border-radius: 18px; overflow: hidden; }
+  .detail-hero .cover { border-radius: 0; }
+  .detail-hero > div:last-child { padding: 16px; }
+  .detail-title { font-size: 1.4rem; }
+  .detail-catch { font-size: .92rem; }
+  .info-table { font-size: .84rem; }
+  .info-table th { width: 6.4em; padding-right: 6px; white-space: nowrap; }
+  .tag-cell .chip { font-size: .7rem; padding: 1px 7px; }
+  .detail-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .detail-actions .btn { padding: 11px 10px; font-size: .86rem; }
+  .detail-actions .btn:first-child:nth-last-child(odd) { grid-column: 1 / -1; }
+  .detail-grid { margin-top: 16px; gap: 16px; }
+  .panel { padding: 16px; border-radius: 14px; }
+  .talk-bubble { font-size: .88rem; }
+
+  /* おみくじ */
+  .omikuji-box { padding: 24px 14px; border-radius: 20px; }
+  .omikuji-controls { flex-direction: column; align-items: stretch; }
+  .omikuji-controls .btn { padding: 13px; }
+
+  /* フッター */
+  .site-footer { padding: 22px 0; }
+  .footer-nav { gap: 2px 14px; }
+}
+@media (max-width: 720px) {
+  .more-link { white-space: nowrap; font-size: .8rem; }
+  .section-head { align-items: center; }
+  .rank-highlight { padding: 3px 8px; }
+}
+@media (max-width: 720px) {
+  .game-card .card-meta .chip:not(.chip-gold):not(.chip-green):not(.chip-red) { display: none; }
+  .game-card .cover { width: 40%; min-height: 0; aspect-ratio: 460 / 215; align-self: center; margin: 10px 0 10px 10px; border-radius: 8px; }
+  .game-card .card-title { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .game-card .card-meta { gap: 4px; }
+}
